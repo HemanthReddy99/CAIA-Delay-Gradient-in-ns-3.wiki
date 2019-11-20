@@ -25,6 +25,7 @@
 * Debugging code and eliminating shadow window implementation
 ### Week 8 (Nov 18 - Nov 20)
 * Debugging the code and commenting for future references
+* Added everything to git repository
 ## Summary
 
 ## List of files modified
