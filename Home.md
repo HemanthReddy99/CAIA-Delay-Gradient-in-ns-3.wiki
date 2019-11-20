@@ -25,4 +25,11 @@
 * Debugging code and eliminating shadow window implementation
 ### Week 8 (Nov 18 - Nov 20)
 * Debugging the code and commenting for future references
+## Summary
 
+## List of files modified
+* `src/model/internet/wscript`
+## List of files added
+* `src/model/internet/tcp-cgc.h`
+* `src/model/internet/tcp-gdg.cc`
+* `scratch/tcp-cgc-dumbbell.cc`
