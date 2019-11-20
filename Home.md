@@ -34,4 +34,4 @@
 ## List of files added
 * `src/model/internet/tcp-cdg.h`
 * `src/model/internet/tcp-cdg.cc`
-* `scratch/tcp-cgd-dumbbell.cc`
+* `examples/tcp/tcp-cgd-dumbbell.cc`
