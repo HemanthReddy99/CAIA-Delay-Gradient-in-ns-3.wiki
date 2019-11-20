@@ -1,7 +1,7 @@
 # Welcome to the CAIA-Delay-Gradient-in-ns-3 wiki!
 ## Weekly Progress
 ### Week 1 (Sept 23 - Sept 29)
-* Completed setting up Github repository .
+* Completed setting up Github repository.
 * Studied the pre-requisites to understand the papers.
 * Consulted the instructors for guidance.
 ### Week 2 (Sept 30 - Oct 6)
@@ -14,8 +14,15 @@
 * Analyzed what and where to implement in ns3
 ### Week 4 (Oct 14 - Oct 20)
 * Updated ns3 source code in local repository
-* Synchronized github repository with local repository
-* Still going on.....
-
-
+* Synchronized GitHub repository with local repository
+### Week 5 (Oct 21 - Oct 27)
+* Added .cc and .h files in Local repository
+* Started coding in .h and .cc files
+### Week 6 (Oct 28 - Nov 3)
+* Finished coding .cc and .h files
+* Created a dumbbell topology to test the TCP
+### Week 7 (Nov 4 - Nov 10)
+* Debugging code and eliminating shadow window implementation
+### Week 8 (Nov 18 - Nov 20)
+* Debugging the code and commenting for future references
 
