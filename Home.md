@@ -33,4 +33,4 @@
 ## List of files added
 * `src/model/internet/tcp-cgc.h`
 * `src/model/internet/tcp-gdg.cc`
-* `scratch/tcp-cgc-dumbbell.cc`
+* `scratch/tcp-cgd-dumbbell.cc`
