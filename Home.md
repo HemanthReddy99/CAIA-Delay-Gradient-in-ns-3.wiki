@@ -2,7 +2,7 @@
 ## Weekly Progress
 ### Week 1 (Sept 23 - Sept 29)
 * Completed setting up Github repository.
-* Studied the pre-requisites to understand the papers.
+* Studied the pre-requisites for understanding the papers.
 * Consulted the instructors for guidance.
 ### Week 2 (Sept 30 - Oct 6)
 * Learnt basics of git
@@ -22,9 +22,9 @@
 * Finished coding .cc and .h files
 * Created a dumbbell topology to test the TCP
 ### Week 7 (Nov 4 - Nov 10)
+* Met the instructor
 * Debugging code and eliminating shadow window implementation
 ### Week 8 (Nov 18 - Nov 20)
-* Met the instructor
 * Debugging the code and commenting for future references
 * Added everything to the git repository
 ## Summary
