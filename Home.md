@@ -31,6 +31,6 @@
 ## List of files modified
 * `src/model/internet/wscript`
 ## List of files added
-* `src/model/internet/tcp-cgc.h`
-* `src/model/internet/tcp-gdg.cc`
+* `src/model/internet/tcp-cdg.h`
+* `src/model/internet/tcp-cdg.cc`
 * `scratch/tcp-cgd-dumbbell.cc`
